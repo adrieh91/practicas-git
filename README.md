@@ -12,3 +12,7 @@ Soy estudiante del ciclo formativo y estoy aprendiendo a utilizar Git y GitHub p
 ## Objetivo de la práctica
 
 El objetivo de esta práctica es familiarizarme con Git, crear un repositorio local, conectarlo con GitHub y realizar varios commits.
+
+## Comandos aprendidos
+
+Durante esta práctica he utilizado comandos como git init, git add, git commit, git status, git remote y git push.
