@@ -8,3 +8,7 @@ Ciclo formativo: 2º de ASIR
 ## Presentación personal
 
 Soy estudiante del ciclo formativo y estoy aprendiendo a utilizar Git y GitHub para controlar versiones, organizar proyectos y trabajar de forma más profesional.
+
+## Objetivo de la práctica
+
+El objetivo de esta práctica es familiarizarme con Git, crear un repositorio local, conectarlo con GitHub y realizar varios commits.
